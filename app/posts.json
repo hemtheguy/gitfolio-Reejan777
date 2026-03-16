@@ -1,0 +1,19 @@
+{
+  "posts": [
+    {
+      "id": "getting-started-with-php-and-laravel",
+      "date": "Oct 1, 2023",
+      "title": "Getting Started with PHP and Laravel"
+    },
+    {
+      "id": "organizing-your-finances-with-money-map",
+      "date": "Sep 15, 2023",
+      "title": "Organizing Your Finances with Money Map"
+    },
+    {
+      "id": "building-sneakervault-my-take-on-managing-collections",
+      "date": "Aug 20, 2023",
+      "title": "Building SneakerVault: My Take on Managing Collections"
+    }
+  ]
+}
